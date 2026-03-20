@@ -52,3 +52,7 @@ xrun.history
 
 # Normal CMake build directory
 /build
+
+# Bazel additions
+/bazel-*
+/MODULE.bazel.lock

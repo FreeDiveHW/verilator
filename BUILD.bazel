@@ -306,6 +306,7 @@ cc_library(
         "include/verilated_threads.cpp",
         "include/verilated_vcd_c.cpp",
         "include/verilated_vpi.cpp",
+        "include/verilated_timing.cpp",
     ],
     hdrs = [
         "include/verilated_config.h",
@@ -338,6 +339,7 @@ cc_library(
             "-Wno-unused-const-variable",
             "-std=c++17",
             "-ffp-contract=off",
+            "-fcoroutines",
         ],
     }),
     includes = ["include"],
