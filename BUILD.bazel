@@ -286,8 +286,10 @@ cc_library(
         "include/vltstd/sv_vpi_user.h",
         "include/vltstd/svdpi.h",
         "include/vltstd/vpi_user.h",
+        "include/vltstd/veriuser.h",
     ],
     strip_include_prefix = "include/vltstd",
+    visibility = ['//visibility:public'],
 )
 
 cc_library(
@@ -307,6 +309,7 @@ cc_library(
         "include/verilated_vcd_c.cpp",
         "include/verilated_vpi.cpp",
         "include/verilated_timing.cpp",
+        "include/verilated_dpi.cpp",
     ],
     hdrs = [
         "include/verilated_config.h",
